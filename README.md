@@ -1,6 +1,6 @@
 # PyESPER
 
-[![Python application](https://github.com/d-sandborn/PyESPER/actions/workflows/python-app.yml/badge.svg)](https://github.com/d-sandborn/PyESPER/actions/workflows/python-app.yml)
+[![Python application](https://github.com/LarissaMDias/PyESPER/actions/workflows/python-app.yml/badge.svg)](https://github.com/LarissaMDias/PyESPER/actions/workflows/python-app.yml)
 
 PyESPER is a Python implementation of MATLAB Empirical Seawater Property Estimation Routines ([ESPERs](https://github.com/BRCScienceProducts/ESPER)), and the present version consists of a preliminary package which implements these routines. These routines provide estimates of seawater biogeochemical properties at user-provided sets of coordinates, depth, and available biogeochemical properties. 
 
