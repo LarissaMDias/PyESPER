@@ -117,13 +117,30 @@ PyESPER returns three dictionaries, shape `(n, e)` where `n` is the number of co
 
 ---
 
+## Citation
+
+If you use this code in your research, please cite our peer-reviewed paper (published under [CC BY 4.0](https://creativecommons.org)):
+
+> Dias, L. M. and Carter, B. R.: PyESPERv1.0.0: a Python implementation of empirical seawater property estimation routines (ESPERs), *Geosci. Model Dev.*, 18, 7275–7295, https://doi.org/10.5194/gmd-18-7275-2025, 2025.
+
+```bibtex
+@article{Dias2025,
+  author  = {Dias, Larissa M. and Carter, Brendan R.},
+  title   = {PyESPERv1.0.0: a Python implementation of empirical seawater property estimation routines (ESPERs)},
+  journal = {Geoscientific Model Development},
+  volume  = {18},
+  pages   = {7275--7295},
+  year    = {2025},
+  doi     = {10.5194/gmd-18-7275-2025}
+}
+```
+
 ## References
 
-If you use this package, cite the relevant publications:
+This package builds upon the original MATLAB ESPER algorithms and earlier empirical routines. Please also consider citing the relevant underlying publications:
 
-* **PyESPER Implementation:** Carter et al., 2021 (doi: 10.1002/lom3/10461)
-* **LIRv3 / ESPER_NN (ESPERv1.1):** Carter, 2021 (doi: 10.5281/ZENODO.5512697)
-* **LIARv1:** Carter et al., 2016 (doi: 10.1002/lom3.10087)
-* **LIARv2, LIPHR, LINR:** Carter et al., 2018 (doi: 10.1002/lom3.10232)
-* **LIPR, LISIR, LIOR:** Carter et al., 2021 (doi: 10.1002/lom3/10232)
-* **Neural Network Inspiration (CANYON-B):** Bittig et al., 2018 (doi: 10.3389/fmars.2018.00328)
+* **Original MATLAB ESPERs (LIRv3, ESPER_NN, LIPR, LISIR, LIOR):** Carter et al., 2021 (doi: `10.1002/lom3.10461`)
+* **ESPERv1.1 Zenodo Archive:** Carter, 2021 (doi: `10.5281/ZENODO.5512697`)
+* **LIARv1:** Carter et al., 2016 (doi: `10.1002/lom3.10087`)
+* **LIARv2, LIPHR, LINR:** Carter et al., 2018 (doi: `10.1002/lom3.10232`)
+* **Neural Network Inspiration (CANYON-B):** Bittig et al., 2018 (doi: `10.3389/fmars.2018.00328`)
